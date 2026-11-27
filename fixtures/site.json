@@ -1,0 +1,98 @@
+{
+  "segments": {
+    "S1": [
+      "A",
+      "M"
+    ],
+    "S2": [
+      "M",
+      "B"
+    ],
+    "S3": [
+      "B",
+      "C"
+    ],
+    "S4": [
+      "C",
+      "D"
+    ]
+  },
+  "access_paths": {
+    "J2": [
+      [
+        "M"
+      ],
+      [
+        "B",
+        "C"
+      ]
+    ],
+    "J3": [
+      [
+        "M"
+      ],
+      [
+        "B",
+        "C"
+      ]
+    ],
+    "J4": [
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ]
+  },
+  "providers": {
+    "water": {
+      "proof": "pressure",
+      "common_clearance_mm": 250
+    },
+    "telecom": {
+      "proof": "continuity",
+      "common_clearance_mm": 250
+    },
+    "power": {
+      "proof": "insulation",
+      "common_clearance_mm": 310
+    }
+  },
+  "customers": {
+    "H1": [
+      "J1",
+      "J2"
+    ],
+    "H2": [
+      "J1",
+      "J3"
+    ],
+    "H3": [
+      "J4"
+    ]
+  },
+  "drawing": {
+    "r1": {
+      "J1": "S1",
+      "J2": "S2",
+      "J3": "S2",
+      "J4": "S4"
+    },
+    "r2": {
+      "J1": "S1",
+      "J2": "S2",
+      "J3": "S3",
+      "J4": "S4"
+    }
+  },
+  "device_channels": [
+    "crew",
+    "power",
+    "survey",
+    "telecom",
+    "tool",
+    "water",
+    "window"
+  ]
+}
